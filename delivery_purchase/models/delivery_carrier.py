@@ -97,7 +97,7 @@ class DeliveryCarrier(models.Model):
             return {
                 "success": False,
                 "price": 0.0,
-                "error_message": e.name,
+                "error_message": str(e),
                 "warning_message": False,
             }
         if order.company_id.currency_id.id != order.currency_id.id:
